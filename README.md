@@ -2,14 +2,23 @@
 
 I spent 19 years in the flooring industry: managing a flooring shop, then working at a distributor, where I spent the last 9 years in the transport office sharing responsibility for drivers, the fleet and compliance. Along the way I started writing small programs to solve problems I saw at work, feeding a long time passion for coding.
 
-I'm now focusing on a career change into software development, learning and building as much as I can. I started with Python and I'm now learning Java, working towards Spring Boot and REST APIs.
+I'm now focusing on a career change into software development, learning and building as much as I can. I started with Python, moved on to Java, and I'm now building REST APIs with Spring Boot.
+
+## ⭐ Featured: from console app to REST API
+
+One project, built three times, each version taking the same design further:
+
+1. **[Stock Management System (Python)](https://github.com/RSmithCoding/stock_system_oop):** my first object-oriented project designed from scratch, a console app with JSON saving
+2. **[Stock Management System (Java)](https://github.com/RSmithCoding/stock-system-java):** rewritten in Java, then given a SQLite database using JDBC and the repository pattern
+3. **[Stock API](https://github.com/RSmithCoding/stock-api):** the same design as a Spring Boot REST API, with JPA, error handling, transactions and a Postman collection
 
 ## 🛠️ Projects
 
 | Project | What it does | Built with |
 |---|---|---|
-| [Stock Management System (Java)](https://github.com/RSmithCoding/stock-system-java) | Java rewrite of my Python stock system, built in stages: a console app first, then a database, then a Spring Boot REST API | Java, OOP |
-| [Stock Management System (Python)](https://github.com/RSmithCoding/stock_system_oop) | Shop stock manager with sales, deliveries, low-stock warnings, a sales history and automatic saving. My first object-oriented project designed from scratch | Python, OOP, JSON |
+| [Stock API](https://github.com/RSmithCoding/stock-api) | REST API for shop stock: products, sales, deliveries and history, with clear error responses and transactions | Java, Spring Boot, JPA, H2 |
+| [Stock Management System (Java)](https://github.com/RSmithCoding/stock-system-java) | Console stock manager rewritten from Python into Java, then moved onto a SQLite database | Java, JDBC, SQLite |
+| [Stock Management System (Python)](https://github.com/RSmithCoding/stock_system_oop) | Shop stock manager with sales, deliveries, low-stock warnings, a sales history and automatic saving | Python, OOP, JSON |
 | [Gym App](https://github.com/RSmithCoding/gym-app) | Workout tracker: build sessions and log sets, reps and weights | Python, SQLite |
 | [Algorithm Practice](https://github.com/RSmithCoding/algorithm-practice) | Algorithm problems based on real situations from flooring, transport and the gym, such as drivers' hours, fleet inspections and giving change | Python |
 | [Ride Cast](https://github.com/RSmithCoding/ride-cast) | Compares live weather at three mountain bike parks side by side | Python, REST API |
@@ -24,16 +33,19 @@ Also: [The Dumb Quest](https://github.com/RSmithCoding/dumb-quest) and [Calculat
 
 ## 🌱 Currently working on
 
-- **Learning Java:** the Java stock system's console app is done, and next it moves to a database
-- **Spring Boot and REST APIs:** turning the Java stock system into an API
+- **Stock API, phase 4:** request validation, unit tests with JUnit, and moving from H2 to PostgreSQL
 - The last two Algorithm Practice problems: carpet roll cutting and delivery routes
 - Progress reports and charts for Gym App
 - My portfolio website
 
 ## 🧰 Skills
 
-**Languages:** Python · Java · SQL · HTML · CSS
+**Languages:** Java · Python · SQL · HTML · CSS
 
-**Concepts:** Object-oriented programming · Algorithms (searching, greedy, sorting) · Input validation and error handling
+**Frameworks and libraries:** Spring Boot · Spring Data JPA · JDBC · pandas · Tkinter · requests
 
-**Libraries and tools:** SQLite · JSON · pandas · Tkinter · requests · Jupyter · IntelliJ IDEA · Git and GitHub
+**Concepts:** Object-oriented programming · REST APIs · Layered architecture (controller, service, repository) · Dependency injection · Transactions · Algorithms (searching, greedy, sorting) · Input validation and error handling
+
+**Databases:** SQLite · H2
+
+**Tools:** IntelliJ IDEA · Maven · Postman · Git and GitHub · Jupyter
