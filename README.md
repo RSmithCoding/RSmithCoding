@@ -1,10 +1,10 @@
-# Hi, I'm Russell 👋
+# Hi, I'm Russell
 
 I spent 19 years in the flooring industry: managing a flooring shop, then working at a distributor, where I spent the last 9 years in the transport office sharing responsibility for drivers, the fleet and compliance. Along the way I started writing small programs to solve problems I saw at work, feeding a long time passion for coding.
 
 I'm now focusing on a career change into software development, learning and building as much as I can. I started with Python, moved on to Java, and I'm now building REST APIs with Spring Boot.
 
-## ⭐ Featured: from console app to REST API
+## Featured: from console app to REST API
 
 One project, built three times, each version taking the same design further:
 
@@ -12,7 +12,7 @@ One project, built three times, each version taking the same design further:
 2. **[Stock Management System (Java)](https://github.com/RSmithCoding/stock-system-java):** rewritten in Java, then given a SQLite database using JDBC and the repository pattern
 3. **[Stock API](https://github.com/RSmithCoding/stock-api):** the same design as a Spring Boot REST API, with JPA, error handling, transactions and a Postman collection
 
-## 🛠️ Projects
+## Projects
 
 | Project | What it does | Built with |
 |---|---|---|
@@ -31,14 +31,14 @@ One project, built three times, each version taking the same design further:
 
 Also: [The Dumb Quest](https://github.com/RSmithCoding/dumb-quest) and [Calculator](https://github.com/RSmithCoding/calculator), two of my earliest projects, kept to show where I started.
 
-## 🌱 Currently working on
+## Currently working on
 
 - **Stock API, phase 4:** request validation, unit tests with JUnit, and moving from H2 to PostgreSQL
 - The last two Algorithm Practice problems: carpet roll cutting and delivery routes
 - Progress reports and charts for Gym App
 - My portfolio website
 
-## 🧰 Skills
+## Skills
 
 **Languages:** Java · Python · SQL · HTML · CSS
 
