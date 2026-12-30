@@ -2,7 +2,7 @@
 
 I spent 19 years in the flooring industry: managing a flooring shop, then working at a distributor, where I spent the last 9 years in the transport office sharing responsibility for drivers, the fleet and compliance. Along the way I started writing small programs to solve problems I saw at work, feeding a long time passion for coding.
 
-I'm now focusing on a career change into software development, learning and building as much as I can. I started with Python, moved on to Java, and I'm now building REST APIs with Spring Boot.
+I'm now focusing on a career change into software development, learning and building as much as I can. I started with Python, moved on to Java, and I now build tested REST APIs with Spring Boot and PostgreSQL.
 
 ## Featured: from console app to REST API
 
@@ -10,13 +10,13 @@ One project, built three times, each version taking the same design further:
 
 1. **[Stock Management System (Python)](https://github.com/RSmithCoding/stock_system_oop):** my first object-oriented project designed from scratch, a console app with JSON saving
 2. **[Stock Management System (Java)](https://github.com/RSmithCoding/stock-system-java):** rewritten in Java, then given a SQLite database using JDBC and the repository pattern
-3. **[Stock API](https://github.com/RSmithCoding/stock-api):** the same design as a Spring Boot REST API, with JPA, error handling, transactions and a Postman collection
+3. **[Stock API](https://github.com/RSmithCoding/stock-api):** the same design as a Spring Boot REST API on PostgreSQL, with validation, error handling, transactions, exact money values and a full test suite (JUnit, Mockito and MockMvc)
 
 ## Projects
 
 | Project | What it does | Built with |
 |---|---|---|
-| [Stock API](https://github.com/RSmithCoding/stock-api) | REST API for shop stock: products, sales, deliveries and history, with clear error responses and transactions | Java, Spring Boot, JPA, H2 |
+| [Stock API](https://github.com/RSmithCoding/stock-api) | REST API for shop stock: products, sales, deliveries and history, with validation, clear error responses, transactions and unit, web-layer and integration tests | Java, Spring Boot, JPA, PostgreSQL, JUnit, Mockito |
 | [Stock Management System (Java)](https://github.com/RSmithCoding/stock-system-java) | Console stock manager rewritten from Python into Java, then moved onto a SQLite database | Java, JDBC, SQLite |
 | [Stock Management System (Python)](https://github.com/RSmithCoding/stock_system_oop) | Shop stock manager with sales, deliveries, low-stock warnings, a sales history and automatic saving | Python, OOP, JSON |
 | [Gym App](https://github.com/RSmithCoding/gym-app) | Workout tracker: build sessions and log sets, reps and weights | Python, SQLite |
@@ -33,7 +33,7 @@ Also: [The Dumb Quest](https://github.com/RSmithCoding/dumb-quest) and [Calculat
 
 ## Currently working on
 
-- **Stock API, phase 4:** request validation, unit tests with JUnit, and moving from H2 to PostgreSQL
+- **Stock API next steps:** API documentation with Swagger / OpenAPI, automated testing with GitHub Actions, and Docker
 - The last two Algorithm Practice problems: carpet roll cutting and delivery routes
 - Progress reports and charts for Gym App
 - My portfolio website
@@ -42,10 +42,12 @@ Also: [The Dumb Quest](https://github.com/RSmithCoding/dumb-quest) and [Calculat
 
 **Languages:** Java · Python · SQL · HTML · CSS
 
-**Frameworks and libraries:** Spring Boot · Spring Data JPA · JDBC · pandas · Tkinter · requests
+**Frameworks and libraries:** Spring Boot · Spring Data JPA · Bean Validation · JDBC · pandas · Tkinter · requests
 
-**Concepts:** Object-oriented programming · REST APIs · Layered architecture (controller, service, repository) · Dependency injection · Transactions · Algorithms (searching, greedy, sorting) · Input validation and error handling
+**Testing:** JUnit 5 · Mockito · MockMvc
 
-**Databases:** SQLite · H2
+**Concepts:** Object-oriented programming · REST APIs · Layered architecture (controller, service, repository) · Dependency injection · Transactions · Unit and integration testing · Algorithms (searching, greedy, sorting) · Input validation and error handling
+
+**Databases:** PostgreSQL · SQLite · H2
 
 **Tools:** IntelliJ IDEA · Maven · Postman · Git and GitHub · Jupyter
